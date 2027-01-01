@@ -7,7 +7,7 @@
     "modules-right": ["temperature", "cpu", "memory","pulseaudio", "network", "battery"],
     // Modules configuration
     "clock": {
-        "format": "{:%I:%M %p - %a %d %b %G}",
+        "format": "{:%I:%M %p - %a %d %b %Y}",
         "tooltip": true,
         "tooltip-format": "<tt><small>{calendar}</small></tt>",
 		 "calendar": {
